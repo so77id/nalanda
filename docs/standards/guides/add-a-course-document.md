@@ -47,6 +47,8 @@ content/courses/sample-course/
 ├── evaluaciones/              # one document per evaluation, the "Evaluaciones" group of index.yaml
 │   ├── control-1.mdx          # presentation: none     — <PdfEmbed> (pauta) + <SheetEmbed> (notas), §6h
 │   └── solemne-1.mdx          # presentation: none     — the same, with the grades on a Publicar-en-la-web link (§6g, ADR-0087)
+├── notas/                     # the "Notas" group of index.yaml
+│   └── notas-del-curso.mdx    # presentation: none     — <SheetEmbed> around the whole course's grades, §6h
 ├── ensayos/                   # practice exams, the "Ensayos" group of index.yaml; their pauta is published on purpose, before the control
 │   └── ensayo-control-4.mdx   # presentation: none     — <PdfEmbed> (pauta), §6h
 ├── 06-java-desde-cpp.mdx      # presentation: explicit — uses <SideBySide>, plus a markdown ##
@@ -1962,8 +1964,11 @@ one granted `allow-same-origin`, must never hold. Share the file as
 _cualquiera con el enlace puede ver_ and look at the page, for the same reason
 as a sheet.
 
-**For the grades, the share link frames the whole sheet**, names included. To
-show fewer columns, use the published link of 6g — and read what its `range`
+**The whole course's grades** live in one document,
+`notas/notas-del-curso.mdx`, in a "Notas" group of its own; the evaluations
+after Control 1 and Solemne 1 carry only their pauta. **For the grades, the
+share link frames the whole sheet**, names included. To show fewer columns,
+use the published link of 6g — and read what its `range`
 does not hide before you choose it.
 
 **Write the document after the evaluation, never before.** Everything under

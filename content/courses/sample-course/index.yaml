@@ -55,6 +55,9 @@ entries:
       - docId: control-4
       - docId: solemne-2
       - docId: control-recuperativo
+  - label: Notas
+    children:
+      - docId: notas-del-curso
   - label: Recursos
     children:
       - docId: encuesta-etc
