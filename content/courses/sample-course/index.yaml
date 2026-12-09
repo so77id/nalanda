@@ -53,6 +53,8 @@ entries:
       - docId: control-2
       - docId: control-3
       - docId: control-4
+      - docId: solemne-2
+      - docId: control-recuperativo
   - label: Recursos
     children:
       - docId: encuesta-etc
